@@ -1,0 +1,37 @@
+name: Render Video Remotion
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+      - master
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Ensure Remotion browser
+        run: npx remotion browser ensure
+
+      - name: Render video MP4 (1080x1920, 30fps)
+        run: npx remotion render SapaTemanBaru out/sapa-teman-baru.mp4
+
+      - name: Upload video artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: sapa-teman-baru-video
+          path: out/sapa-teman-baru.mp4
+          retention-days: 30
