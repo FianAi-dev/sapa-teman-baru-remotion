@@ -1,3 +1,8 @@
+import scene1Img from '../assets/images/scene-1-pagi.jpg';
+import scene2Img from '../assets/images/scene-2-sapa.jpg';
+import scene3Img from '../assets/images/scene-3-belajar.jpg';
+import scene4Img from '../assets/images/scene-4-bermain.jpg';
+
 export const VIDEO_FPS = 30;
 export const VIDEO_WIDTH = 1080;
 export const VIDEO_HEIGHT = 1920;
@@ -30,7 +35,7 @@ export type SceneItem = {
 export const SCENES: SceneItem[] = [
   {
     id: 'intro-pagi',
-    image: 'images/scene-1-pagi.jpg',
+    image: scene1Img,
     startSec: 0,
     endSec: 35.55,
     label: 'Pagi Ceria di Sekolah',
@@ -39,7 +44,7 @@ export const SCENES: SceneItem[] = [
   },
   {
     id: 'sapa-teman',
-    image: 'images/scene-2-sapa.jpg',
+    image: scene2Img,
     startSec: 35.55,
     endSec: 53.3,
     label: 'Sapa Teman Baru',
@@ -48,7 +53,7 @@ export const SCENES: SceneItem[] = [
   },
   {
     id: 'belajar-bersama',
-    image: 'images/scene-3-belajar.jpg',
+    image: scene3Img,
     startSec: 53.3,
     endSec: 71.1,
     label: 'Belajar & Tertawa',
@@ -57,7 +62,7 @@ export const SCENES: SceneItem[] = [
   },
   {
     id: 'bermain-setia',
-    image: 'images/scene-4-bermain.jpg',
+    image: scene4Img,
     startSec: 71.1,
     endSec: 106.7,
     label: 'Teman Baik & Setia',
@@ -66,7 +71,7 @@ export const SCENES: SceneItem[] = [
   },
   {
     id: 'reff2-belajar',
-    image: 'images/scene-3-belajar.jpg',
+    image: scene3Img,
     startSec: 106.7,
     endSec: 124.45,
     label: 'Belajar Bersama Lagi!',
@@ -75,7 +80,7 @@ export const SCENES: SceneItem[] = [
   },
   {
     id: 'reff2-bermain',
-    image: 'images/scene-4-bermain.jpg',
+    image: scene4Img,
     startSec: 124.45,
     endSec: 142.2,
     label: 'Sekolahku Menyenangkan',
@@ -84,7 +89,7 @@ export const SCENES: SceneItem[] = [
   },
   {
     id: 'outro-pagi',
-    image: 'images/scene-1-pagi.jpg',
+    image: scene1Img,
     startSec: 142.2,
     endSec: 160,
     label: 'Sampai Jumpa Besok!',
